@@ -10,7 +10,7 @@ pipeline {
         stage('Checkout') {
             steps {
                 git branch: 'master',
-                    url: 'https://github.com/LondheShubham153/two-tier-flask-app.git'
+                    url: 'https://github.com/badapure/two-tier-app'
             }
         }
 
